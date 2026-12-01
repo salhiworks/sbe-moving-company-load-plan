@@ -1,0 +1,366 @@
+{
+  "about": "Provenance of every bundled photograph of moving-company-load-plan: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/moving-company-load-plan/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-28",
+  "originals": [
+    {
+      "master": "pexels-4246119.jpg",
+      "source": "pexels",
+      "pexelsId": 4246119,
+      "page": "https://www.pexels.com/photo/empty-apartment-with-packed-carton-boxes-before-moving-4246119/",
+      "photographer": "Ketut Subiyanto",
+      "photographerProfile": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4246119/pexels-photo-4246119.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5977,
+      "height": 3985,
+      "sha256": "2422bb6dca7d5b5cd9e466304449f655251783ee54b81bcd79eb3cc3c86abd26",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero",
+          "crop": {
+            "left": 700,
+            "top": 0,
+            "width": 3188,
+            "height": 3985
+          },
+          "retouch": [],
+          "alt": "Packed cardboard boxes in a bright, empty room — one marked “Kitchen” in pen — beside a sheeted armchair and a tape gun."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5025659.jpg",
+      "source": "pexels",
+      "pexelsId": 5025659,
+      "page": "https://www.pexels.com/photo/brown-cardboard-boxes-inside-a-van-5025659/",
+      "photographer": "Artem Podrez",
+      "photographerProfile": "https://www.pexels.com/@artempodrez/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5025659/pexels-photo-5025659.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6144,
+      "height": 3456,
+      "sha256": "f86ba4e0338c2366db3274fcc9169962dc522b79601ce91c5a6271bb845c2f22",
+      "generated": false,
+      "uses": [
+        {
+          "id": "van",
+          "crop": null,
+          "retouch": [],
+          "alt": "Cardboard boxes stacked inside an empty van, its back doors open onto a quiet street at sunset."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4246100.jpg",
+      "source": "pexels",
+      "pexelsId": 4246100,
+      "page": "https://www.pexels.com/photo/carton-boxes-and-suitcases-placed-on-bed-in-empty-light-room-4246100/",
+      "photographer": "Ketut Subiyanto",
+      "photographerProfile": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4246100/pexels-photo-4246100.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5911,
+      "height": 3941,
+      "sha256": "b71542b0e6ae70b26aaaa1ab7baf49bd8f23bfeb67d03500904ccd10beecae66",
+      "generated": false,
+      "uses": [
+        {
+          "id": "attic",
+          "crop": null,
+          "retouch": [],
+          "alt": "Taped boxes and two suitcases on a bed in an attic room under a skylight."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4246183.jpg",
+      "source": "pexels",
+      "pexelsId": 4246183,
+      "page": "https://www.pexels.com/photo/crop-woman-with-packing-paper-and-belongings-4246183/",
+      "photographer": "Ketut Subiyanto",
+      "photographerProfile": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4246183/pexels-photo-4246183.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 3375,
+      "sha256": "d2c148bb96ad5b86eb85a79e522e892315a4f75f0231b8f01b5dcbc71e87a56f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wrapping",
+          "crop": null,
+          "retouch": [],
+          "alt": "Hands wrapping a green ceramic bowl in brown packing paper over an open box."
+        }
+      ]
+    },
+    {
+      "master": "pexels-5759123.jpg",
+      "source": "pexels",
+      "pexelsId": 5759123,
+      "page": "https://www.pexels.com/photo/steel-doors-inside-warehouse-5759123/",
+      "photographer": "David Slaager",
+      "photographerProfile": "https://www.pexels.com/@david-slaager-3875806/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/5759123/pexels-photo-5759123.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4032,
+      "height": 3024,
+      "sha256": "6840d0c63f4277e8ffd3bd91a0006e54df341e00b7b3fdd4d454bbea9bba6a6e",
+      "generated": false,
+      "uses": [
+        {
+          "id": "storage",
+          "crop": null,
+          "retouch": [],
+          "alt": "A long row of steel storage units with numbered doors along a mezzanine walkway."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7218504.jpg",
+      "source": "pexels",
+      "pexelsId": 7218504,
+      "page": "https://www.pexels.com/photo/brown-cardboard-boxes-on-wooden-table-7218504/",
+      "photographer": "Blue Bird",
+      "photographerProfile": "https://www.pexels.com/@blue-bird/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7218504/pexels-photo-7218504.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "bf4845d4be7ebdb09caea5083f98b08e274cea836a6aee906038c1cd65121206",
+      "generated": false,
+      "uses": [
+        {
+          "id": "labels",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two packed boxes labelled “Kitchen” and “Office” on a wooden table between tall house plants."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8536926.jpg",
+      "source": "pexels",
+      "pexelsId": 8536926,
+      "page": "https://www.pexels.com/photo/black-wooden-piano-with-music-sheet-on-music-desk-8536926/",
+      "photographer": "Kate Gundareva",
+      "photographerProfile": "https://www.pexels.com/@kate-gundareva-72938767/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8536926/pexels-photo-8536926.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "5fde3ee480a6d51c4a6ce238bb5dc6eaffd781fd1685ec2e11dd5fc3cc5d3dda",
+      "generated": false,
+      "uses": [
+        {
+          "id": "piano",
+          "crop": {
+            "left": 504,
+            "top": 1882,
+            "width": 2520,
+            "height": 2150
+          },
+          "retouch": [],
+          "alt": "An old black upright piano with sheet music open on its stand and a cushioned stool."
+        }
+      ]
+    },
+    {
+      "master": "pexels-3616736.jpg",
+      "source": "pexels",
+      "pexelsId": 3616736,
+      "page": "https://www.pexels.com/photo/shallow-focus-photo-of-furniture-with-bubble-wrap-3616736/",
+      "photographer": "La Miko",
+      "photographerProfile": "https://www.pexels.com/@lamiko/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/3616736/pexels-photo-3616736.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5462,
+      "height": 3641,
+      "sha256": "8d6ef87cdcdebeba23091bc94ec8e8b34b69b48b5756695af868e40dd7e9cda5",
+      "generated": false,
+      "uses": [
+        {
+          "id": "wrapped-chair",
+          "crop": null,
+          "retouch": [],
+          "alt": "A chair wrapped in bubble wrap by a bright window."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4246187.jpg",
+      "source": "pexels",
+      "pexelsId": 4246187,
+      "page": "https://www.pexels.com/photo/crop-unrecognizable-person-packing-ceramic-tableware-in-parchment-4246187/",
+      "photographer": "Ketut Subiyanto",
+      "photographerProfile": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4246187/pexels-photo-4246187.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "7ac59e586df7e259bc268c02e1498b5b2b40adf99863178ec72e37064f854b79",
+      "generated": false,
+      "uses": [
+        {
+          "id": "china",
+          "crop": null,
+          "retouch": [],
+          "alt": "Hands packing ceramic cups and bowls into a box, each wrapped in brown paper."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7203775.jpg",
+      "source": "pexels",
+      "pexelsId": 7203775,
+      "page": "https://www.pexels.com/photo/piles-of-carton-containers-on-floor-in-new-house-7203775/",
+      "photographer": "SHVETS production",
+      "photographerProfile": "https://www.pexels.com/@shvets-production/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7203775/pexels-photo-7203775.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4160,
+      "height": 6240,
+      "sha256": "d8a63cee7e563892030b529ed6afe4c59f9efef4f2d12e8cf250b14e83ac17c2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "stack",
+          "crop": null,
+          "retouch": [],
+          "alt": "Piles of cardboard boxes, some open, across the floor of an empty white room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4246109.jpg",
+      "source": "pexels",
+      "pexelsId": 4246109,
+      "page": "https://www.pexels.com/photo/crop-faceless-man-packing-box-with-scotch-tape-4246109/",
+      "photographer": "Ketut Subiyanto",
+      "photographerProfile": "https://www.pexels.com/@ketut-subiyanto/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4246109/pexels-photo-4246109.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "2ff7142bb1d1a81dfeb146828fff7c4cfb7d894b42d19f9b1b858518c0151ccd",
+      "generated": false,
+      "uses": [
+        {
+          "id": "taping",
+          "crop": null,
+          "retouch": [],
+          "alt": "A man’s hands sealing a large box with a tape gun."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7464646.jpg",
+      "source": "pexels",
+      "pexelsId": 7464646,
+      "page": "https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-cardboard-box-7464646/",
+      "photographer": "RDNE Stock project",
+      "photographerProfile": "https://www.pexels.com/@rdne/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7464646/pexels-photo-7464646.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 6720,
+      "height": 4480,
+      "sha256": "20686e5140b3e43534b0a25f521a7b0dcded52f20f59fcc9ed46fe6c83cc0a94",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hands-box",
+          "crop": null,
+          "retouch": [],
+          "alt": "Seen from above, a kneeling person’s hands on a closed cardboard box on a wooden floor."
+        }
+      ]
+    },
+    {
+      "master": "pexels-29871187.jpg",
+      "source": "pexels",
+      "pexelsId": 29871187,
+      "page": "https://www.pexels.com/photo/hand-holding-keys-in-modern-home-interior-29871187/",
+      "photographer": "Jakub Zerdzicki",
+      "photographerProfile": "https://www.pexels.com/@jakubzerdzicki/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/29871187/pexels-photo-29871187.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 3000,
+      "height": 2001,
+      "sha256": "987478e5e288b56fc84b6d78bed9b54c4ea68c9d2f5c293ca18bfd30802fc2e2",
+      "generated": false,
+      "uses": [
+        {
+          "id": "keys",
+          "crop": null,
+          "retouch": [],
+          "alt": "A hand holding up a set of keys on a house-shaped key ring in a bright living room."
+        }
+      ]
+    },
+    {
+      "master": "pexels-27019426.jpg",
+      "source": "pexels",
+      "pexelsId": 27019426,
+      "page": "https://www.pexels.com/photo/facade-of-a-brick-building-in-manchester-27019426/",
+      "photographer": "Onur Satıcı",
+      "photographerProfile": "https://www.pexels.com/@onur-satici-1491195804/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/27019426/pexels-photo-27019426.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 4000,
+      "height": 6000,
+      "sha256": "d7092929acbb5cb15101cf39882b09393dca64f24575c5b12a269dcea34d4d7c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "city",
+          "crop": {
+            "left": 0,
+            "top": 1500,
+            "width": 4000,
+            "height": 2250
+          },
+          "retouch": [],
+          "alt": "Victorian red-brick and terracotta buildings in Manchester under a blue sky."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7489113.jpg",
+      "source": "pexels",
+      "pexelsId": 7489113,
+      "page": "https://www.pexels.com/photo/a-person-holding-a-cardboard-box-7489113/",
+      "photographer": "Gustavo Fring",
+      "photographerProfile": "https://www.pexels.com/@gustavo-fring/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7489113/pexels-photo-7489113.jpeg",
+      "downloadedAt": "2026-11-28",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "26793194e21339598e76588d16ee9a0b863f7b43f65b242cab45826cd4d0bad7",
+      "generated": false,
+      "uses": [
+        {
+          "id": "handover",
+          "crop": null,
+          "retouch": [],
+          "alt": "Two people’s hands passing a cardboard box from one to the other."
+        }
+      ]
+    }
+  ]
+}
